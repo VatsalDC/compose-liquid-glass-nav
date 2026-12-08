@@ -1,0 +1,7 @@
+jdk:
+  - openjdk17
+
+# JitPack runs the library module only: the demo is not needed to build the
+# published artifact and would slow the build down.
+install:
+  - ./gradlew :library:publishToMavenLocal -x test
