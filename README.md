@@ -66,6 +66,12 @@ both verified on device:
 Licensed under the [Apache License 2.0](LICENSE). The glass renderer,
 [Haze](https://github.com/chrisbanes/haze), is Apache-2.0 as well.
 
+## Agent skill
+
+`skills/liquid-glass-nav/SKILL.md` instructs an AI coding agent how to add the
+bars to an app: dependency, `LiquidGlassScaffold` wiring, custom-layout rules,
+theming, glass toggle, haptics, and device verification.
+
 The bubble geometry, drag physics, selection clamping, RTL mirroring and
 TalkBack semantics have unit and instrumented tests. A demo app under `demo/`
 exercises both styles, glass on/off and all three palettes.
