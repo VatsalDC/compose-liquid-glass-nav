@@ -1,9 +1,7 @@
 # Liquid Glass Nav
 
 Two bottom navigation bars for Jetpack Compose: a floating glass capsule with
-an iOS-style bubble, and a full-width native-style bar. Extracted from the
-BeyondTheDevices Android app, so the optics, springs and geometry are the
-tuned originals rather than a re-creation.
+an iOS-style bubble, and a full-width native-style bar.
 
 ```kotlin
 implementation("io.github.vatsaldc:liquid-glass-nav:1.0.0")
@@ -46,9 +44,6 @@ opaque plate drawn under the glass, never from a tint inside the style. The
 bubble blooms in over ~160ms while the finger is down and eases back to a
 painted pill at rest. The native bar is the same idea with one capture: opaque
 plate plus glass behind the content, with a per-tab pill that grows in place.
-
-Two values differ deliberately from the 2.0.0 app this was extracted from,
-both verified on device:
 
 - The bubble runs with no specular or ambient light, so it refracts only the
   backdrop instead of flashing whitish on press.
