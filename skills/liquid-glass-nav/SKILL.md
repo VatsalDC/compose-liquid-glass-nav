@@ -130,11 +130,3 @@ inside the style.
   specular blowout and precision artefacts; the library's bubble runs with no
   specular or ambient light precisely so it refracts only the backdrop.
 
-## Deliberate divergences from the source app
-
-Record these if asked why the library differs from BeyondTheDevices 2.0.0:
-
-- Bubble runs with zero specular/ambient light (pure refraction, no whitish
-  flash on press).
-- Light plate is fully opaque, matching Dark/OLED (no page bleed-through
-  under the glass).
